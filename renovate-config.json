@@ -3,30 +3,23 @@
     "config:base",
     ":preserveSemverRanges"
   ],
+  "labels": [
+    "Dependency"
+  ],
   "packageRules": [
     {
       "matchDepTypes": [
-        "dependency"
-      ],
-      "automerge": true,
-      "addLabels": [
-        "dependency"
-      ]
-    },
-    {
-      "matchDepTypes": [
+        "dependency",
         "devDependencies",
         "optionalDependencies"
       ],
-      "automerge": true,
-      "addLabels": []
+      "automerge": true
     },
     {
       "matchManagers": [
         "github-actions"
       ],
-      "automerge": true,
-      "addLabels": []
+      "automerge": true
     }
   ]
 }
